@@ -1,15 +1,21 @@
-const parent = document.getElementById("parent");
-const timer = document.getElementById("timer");
+const body = document.querySelector("body");
 
+body.addEventListener("click", (event) => {
+     const circleElement = document.createElement("div");
+     circleElement.classList.add("circle");
+     circleElement.textContent="hi";
 
-setInterval(() => {  
-     const currentDate = new Date().getTime();
-const targetDate = new Date(2027,7,18).getTime();
-const timeDifference = targetDate - currentDate;
-const Days = Math.floor(timeDifference / (1000 * 60 * 60 * 24));
-const Hours = Math.floor((timeDifference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-const Minutes = Math.floor((timeDifference % (1000 * 60 * 60)) / (1000 * 60));
-const Seconds = Math.floor((timeDifference % (1000 * 60)) / 1000);
+     const arr = ["red", "blue", "green", "orange", "purple","brown"];
+     circleElement.style.backgroundColor = arr[Math.floor(Math.random() * arr.length)];
 
-timer.textContent =`Remaining time: ${Days} :days ${Hours} :hours ${Minutes} :minutes ${Seconds} :seconds`;
-},1000);
+     circleElement.style.left =`${event.clientX-25}px`;
+     circleElement.style.top  = `${event.clientY-25}px`;
+
+     body.appendChild(circleElement);
+
+     setTimeout(() => {
+        circleElement.remove();
+     },5000)
+
+})
+

@@ -1,14 +1,16 @@
-# Olympic Countdown Timer
+# Click Animation Project
 
-A simple Countdown Timer project built using HTML and JavaScript.
+A fun JavaScript project where colorful animated circles appear wherever you click on the screen.
 
 ## Features
-- Live countdown timer
-- Updates every second
-- Displays days, hours, minutes, and seconds
+- Creates circles on mouse click
+- Random background colors
+- Smooth grow animation
+- Auto removes circles after 5 seconds
 
 ## Technologies Used
 - HTML
+- CSS
 - JavaScript
 
 ## How to Run
@@ -16,4 +18,4 @@ A simple Countdown Timer project built using HTML and JavaScript.
 2. Open `index.html` in your browser
 
 ## Project Demo
-The timer shows the remaining time until the target Olympic date.
+Click anywhere on the screen to generate animated colorful circles.# -Click-Animation-Project
