@@ -1,11 +1,11 @@
-# Income Tax Calculator
+# Olympic Countdown Timer
 
-A simple Income Tax Calculator built using HTML and JavaScript.
+A simple Countdown Timer project built using HTML and JavaScript.
 
 ## Features
-- Enter annual income
-- Calculate tax instantly
-- Simple and beginner-friendly UI
+- Live countdown timer
+- Updates every second
+- Displays days, hours, minutes, and seconds
 
 ## Technologies Used
 - HTML
@@ -16,7 +16,4 @@ A simple Income Tax Calculator built using HTML and JavaScript.
 2. Open `index.html` in your browser
 
 ## Project Demo
-Enter your annual income and click **Calculate Tax** to see the total tax amount.# incometaxcal git init git add README.md git add index.html git add script.js git commit -m first commit git branch -M main git remote add origin https://github.com/bt24cs030-svg/incometaxcal.git git push -u origin main
-# incometaxcal
-# incometaxcal
-# countdowntimer
+The timer shows the remaining time until the target Olympic date.
